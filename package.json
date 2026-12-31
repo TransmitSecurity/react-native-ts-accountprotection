@@ -1,0 +1,50 @@
+{
+  "name": "react-native-ts-accountprotection",
+  "version": "3.0.8",
+  "description": "Wrapper for the Transmit Security Account Protection SDK",
+  "main": "lib/commonjs/index",
+  "module": "lib/module/index",
+  "types": "lib/typescript/src/index.d.ts",
+  "react-native": "src/index",
+  "source": "src/index",
+  "files": [
+    "src",
+    "lib",
+    "android",
+    "ios",
+    "cpp",
+    "*.podspec",
+    "!ios/build",
+    "!android/build",
+    "!android/gradle",
+    "!android/gradlew",
+    "!android/gradlew.bat",
+    "!android/local.properties",
+    "!**/__tests__",
+    "!**/__fixtures__",
+    "!**/__mocks__",
+    "!**/.*"
+  ],
+  "keywords": [
+    "react-native",
+    "ios",
+    "android"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TransmitSecurity/react-native-ts-accountprotection.git"
+  },
+  "homepage": "https://github.com/TransmitSecurity/react-native-ts-accountprotection#readme",
+  "bugs": {
+    "url": "https://github.com/TransmitSecurity/react-native-ts-accountprotection/issues"
+  },
+  "author": "Transmit Security",
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  }
+}
